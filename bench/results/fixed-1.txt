@@ -1,0 +1,42 @@
+
+
+  █ THRESHOLDS 
+
+    unexpected_errors
+    ✓ 'rate<0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    CUSTOM
+    checkout_ms....................: med=1.17s   p(95)=1.18s    max=1.18s count=50    
+    hold_ms........................: med=78.74ms p(95)=211.02ms max=1.23s count=303407
+    orders_paid....................: 50     1.662331/s
+    unexpected_errors..............: 0.00%  0 out of 303457
+
+    HTTP
+    http_req_duration..............: med=78.75ms p(95)=211.14ms max=1.23s count=303457
+      { expected_response:true }...: med=78.75ms p(95)=211.14ms max=1.23s count=303457
+    http_req_failed................: 0.00%  0 out of 303457
+    http_reqs......................: 303457 10088.920058/s
+
+    EXECUTION
+    iteration_duration.............: med=81.13ms p(95)=218.73ms max=1.53s count=303407
+    iterations.....................: 303407 10087.257727/s
+    vus............................: 1000   min=1000        max=1000
+    vus_max........................: 1000   min=1000        max=1000
+
+    NETWORK
+    data_received..................: 65 MB  2.1 MB/s
+    data_sent......................: 46 MB  1.5 MB/s
+
+
+
+┌─────────────────────────┬────────┐
+│ (index)                 │ Values │
+├─────────────────────────┼────────┤
+│ seatsSold               │ 50     │
+│ doubleBookedSeats       │ 0      │
+│ paidOrdersWithoutCharge │ 0      │
+│ chargesWithoutPaidOrder │ 0      │
+└─────────────────────────┴────────┘
